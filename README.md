@@ -1,4 +1,23 @@
-# Guerrilla Mail Code Extractor
+# Shikamaru Nara 奈良シカマル
+
+<table>
+  <tr>
+    <td>
+      <img src="https://comicvine.gamespot.com/a/uploads/scale_small/0/378/863386-jfzsyo.png" width="220">
+    </td>
+    <td>
+
+- Strategic genius of the Hidden Leaf  
+- Member of the Nara Clan  
+- Master of Shadow Possession Jutsu  
+- Known for his exceptionally high IQ  
+- Laid-back personality, brilliant tactician  
+
+    </td>
+  </tr>
+</table>
+
+##  Mail Code Extractor
 
 A modern cyberpunk-themed GUI application for automatically extracting verification codes from temporary emails using Guerrilla Mail API.
 
@@ -51,11 +70,10 @@ python run.py
 
 ## Screenshots
 
-*Coming soon*
+<img width="704" height="607" alt="Screen" src="https://github.com/user-attachments/assets/527dcd52-47fb-48ca-8ec8-d58fd8004923" />
 
-## License
+<img width="710" height="596" alt="Screen1" src="https://github.com/user-attachments/assets/f778d25d-a8ec-4fe0-b279-057c0ee8b043" />
 
-MIT License
 
 ## Disclaimer
 
